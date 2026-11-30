@@ -1,4 +1,4 @@
-# El Oráculo de Dichos
+# NLP: Oráculo de Dichos con Similitud de Coseno
 
 Este es un microproyecto de Procesamiento de Lenguaje Natural (NLP) que actúa como un oráculo interactivo, donde el usuario escribe un pensamiento en lenguaje cotidiano, y el sistema le responde con el dicho o refrán que mejor se adapta a su situación.
 
